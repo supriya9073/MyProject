@@ -1,0 +1,402 @@
+{
+  "vending_machine.SysErr": {
+    "id": "vending_machine.SysErr",
+    "component_type": "class",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/vending_machine.py",
+    "relative_path": "vending_machine.py",
+    "depends_on": [],
+    "start_line": 7,
+    "end_line": 11,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "vending_machine.Sys": {
+    "id": "vending_machine.Sys",
+    "component_type": "class",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/vending_machine.py",
+    "relative_path": "vending_machine.py",
+    "depends_on": [
+      "vending_machine.Sys.buy",
+      "vending_machine.x",
+      "vending_machine.SysErr",
+      "payment.payment_processor.Handler",
+      "vending_machine.Sys.add_money",
+      "vending_machine.Sys.cancel",
+      "vending_machine.amt",
+      "vending_machine.Optional",
+      "vending_machine.Sys.ls",
+      "vending_machine.List",
+      "payment.payment_processor.Tx",
+      "vending_machine.item",
+      "vending_machine.Decimal",
+      "inventory.inventory_manager.Store",
+      "payment.payment_processor.TxStatus",
+      "vending_machine.Sys.pick",
+      "vending_machine.Tuple",
+      "vending_machine.h",
+      "payment.payment_processor.Cash"
+    ],
+    "start_line": 13,
+    "end_line": 83,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "vending_machine.Sys.__init__": {
+    "id": "vending_machine.Sys.__init__",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/vending_machine.py",
+    "relative_path": "vending_machine.py",
+    "depends_on": [
+      "vending_machine.Optional",
+      "payment.payment_processor.Tx",
+      "payment.payment_processor.Handler",
+      "payment.payment_processor.Cash",
+      "inventory.inventory_manager.Store"
+    ],
+    "start_line": 18,
+    "end_line": 21,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "vending_machine.Sys.ls": {
+    "id": "vending_machine.Sys.ls",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/vending_machine.py",
+    "relative_path": "vending_machine.py",
+    "depends_on": [
+      "vending_machine.x",
+      "vending_machine.item",
+      "vending_machine.List",
+      "vending_machine.Tuple"
+    ],
+    "start_line": 23,
+    "end_line": 32,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "vending_machine.Sys.pick": {
+    "id": "vending_machine.Sys.pick",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/vending_machine.py",
+    "relative_path": "vending_machine.py",
+    "depends_on": [
+      "vending_machine.SysErr",
+      "vending_machine.Optional"
+    ],
+    "start_line": 34,
+    "end_line": 43,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "vending_machine.Sys.add_money": {
+    "id": "vending_machine.Sys.add_money",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/vending_machine.py",
+    "relative_path": "vending_machine.py",
+    "depends_on": [
+      "vending_machine.SysErr",
+      "vending_machine.Decimal",
+      "payment.payment_processor.Cash"
+    ],
+    "start_line": 45,
+    "end_line": 51,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "vending_machine.Sys.buy": {
+    "id": "vending_machine.Sys.buy",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/vending_machine.py",
+    "relative_path": "vending_machine.py",
+    "depends_on": [
+      "payment.payment_processor.TxStatus",
+      "vending_machine.Optional",
+      "vending_machine.Tuple",
+      "vending_machine.SysErr",
+      "vending_machine.Decimal",
+      "payment.payment_processor.Cash"
+    ],
+    "start_line": 53,
+    "end_line": 68,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "vending_machine.Sys.cancel": {
+    "id": "vending_machine.Sys.cancel",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/vending_machine.py",
+    "relative_path": "vending_machine.py",
+    "depends_on": [
+      "vending_machine.SysErr",
+      "vending_machine.Decimal",
+      "vending_machine.Optional",
+      "payment.payment_processor.Cash"
+    ],
+    "start_line": 70,
+    "end_line": 83,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "example.main": {
+    "id": "example.main",
+    "component_type": "function",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/example.py",
+    "relative_path": "example.py",
+    "depends_on": [
+      "vending_machine.Sys",
+      "example.item",
+      "example.e",
+      "example.i",
+      "example.pos",
+      "example.datetime",
+      "vending_machine.SysErr",
+      "example.ret",
+      "example.Decimal",
+      "example.timedelta"
+    ],
+    "start_line": 6,
+    "end_line": 29,
+    "has_docstring": true,
+    "docstring": "\n    No docstring provided.\n    "
+  },
+  "inventory.inventory_manager.Store": {
+    "id": "inventory.inventory_manager.Store",
+    "component_type": "class",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/inventory/inventory_manager.py",
+    "relative_path": "inventory/inventory_manager.py",
+    "depends_on": [
+      "inventory.inventory_manager.Store.ls",
+      "inventory.inventory_manager.Store.rm",
+      "inventory.inventory_manager.Store.get_at",
+      "inventory.inventory_manager.Store.put",
+      "inventory.inventory_manager.Store.find",
+      "inventory.inventory_manager.Store.get"
+    ],
+    "start_line": 4,
+    "end_line": 78,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "inventory.inventory_manager.Store.__init__": {
+    "id": "inventory.inventory_manager.Store.__init__",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/inventory/inventory_manager.py",
+    "relative_path": "inventory/inventory_manager.py",
+    "depends_on": [],
+    "start_line": 9,
+    "end_line": 12,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "inventory.inventory_manager.Store.put": {
+    "id": "inventory.inventory_manager.Store.put",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/inventory/inventory_manager.py",
+    "relative_path": "inventory/inventory_manager.py",
+    "depends_on": [],
+    "start_line": 14,
+    "end_line": 36,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "inventory.inventory_manager.Store.rm": {
+    "id": "inventory.inventory_manager.Store.rm",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/inventory/inventory_manager.py",
+    "relative_path": "inventory/inventory_manager.py",
+    "depends_on": [],
+    "start_line": 38,
+    "end_line": 48,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "inventory.inventory_manager.Store.get": {
+    "id": "inventory.inventory_manager.Store.get",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/inventory/inventory_manager.py",
+    "relative_path": "inventory/inventory_manager.py",
+    "depends_on": [],
+    "start_line": 50,
+    "end_line": 54,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "inventory.inventory_manager.Store.get_at": {
+    "id": "inventory.inventory_manager.Store.get_at",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/inventory/inventory_manager.py",
+    "relative_path": "inventory/inventory_manager.py",
+    "depends_on": [],
+    "start_line": 56,
+    "end_line": 63,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "inventory.inventory_manager.Store.ls": {
+    "id": "inventory.inventory_manager.Store.ls",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/inventory/inventory_manager.py",
+    "relative_path": "inventory/inventory_manager.py",
+    "depends_on": [],
+    "start_line": 65,
+    "end_line": 69,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "inventory.inventory_manager.Store.find": {
+    "id": "inventory.inventory_manager.Store.find",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/inventory/inventory_manager.py",
+    "relative_path": "inventory/inventory_manager.py",
+    "depends_on": [],
+    "start_line": 71,
+    "end_line": 78,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "payment.payment_processor.TxStatus": {
+    "id": "payment.payment_processor.TxStatus",
+    "component_type": "class",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/payment/payment_processor.py",
+    "relative_path": "payment/payment_processor.py",
+    "depends_on": [],
+    "start_line": 7,
+    "end_line": 14,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "payment.payment_processor.Tx": {
+    "id": "payment.payment_processor.Tx",
+    "component_type": "class",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/payment/payment_processor.py",
+    "relative_path": "payment/payment_processor.py",
+    "depends_on": [
+      "payment.payment_processor.TxStatus"
+    ],
+    "start_line": 17,
+    "end_line": 25,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "payment.payment_processor.Handler": {
+    "id": "payment.payment_processor.Handler",
+    "component_type": "class",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/payment/payment_processor.py",
+    "relative_path": "payment/payment_processor.py",
+    "depends_on": [
+      "payment.payment_processor.Handler.proc",
+      "payment.payment_processor.Handler.rev",
+      "payment.payment_processor.Tx"
+    ],
+    "start_line": 27,
+    "end_line": 44,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "payment.payment_processor.Handler.proc": {
+    "id": "payment.payment_processor.Handler.proc",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/payment/payment_processor.py",
+    "relative_path": "payment/payment_processor.py",
+    "depends_on": [
+      "payment.payment_processor.Tx"
+    ],
+    "start_line": 33,
+    "end_line": 37,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "payment.payment_processor.Handler.rev": {
+    "id": "payment.payment_processor.Handler.rev",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/payment/payment_processor.py",
+    "relative_path": "payment/payment_processor.py",
+    "depends_on": [
+      "payment.payment_processor.Tx"
+    ],
+    "start_line": 40,
+    "end_line": 44,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "payment.payment_processor.Cash": {
+    "id": "payment.payment_processor.Cash",
+    "component_type": "class",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/payment/payment_processor.py",
+    "relative_path": "payment/payment_processor.py",
+    "depends_on": [
+      "payment.payment_processor.TxStatus",
+      "payment.payment_processor.Tx",
+      "payment.payment_processor.Cash.ret",
+      "payment.payment_processor.Handler",
+      "payment.payment_processor.Cash.rev",
+      "payment.payment_processor.Cash.proc",
+      "payment.payment_processor.Cash.add"
+    ],
+    "start_line": 46,
+    "end_line": 85,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "payment.payment_processor.Cash.__init__": {
+    "id": "payment.payment_processor.Cash.__init__",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/payment/payment_processor.py",
+    "relative_path": "payment/payment_processor.py",
+    "depends_on": [],
+    "start_line": 51,
+    "end_line": 52,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "payment.payment_processor.Cash.add": {
+    "id": "payment.payment_processor.Cash.add",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/payment/payment_processor.py",
+    "relative_path": "payment/payment_processor.py",
+    "depends_on": [],
+    "start_line": 54,
+    "end_line": 58,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "payment.payment_processor.Cash.proc": {
+    "id": "payment.payment_processor.Cash.proc",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/payment/payment_processor.py",
+    "relative_path": "payment/payment_processor.py",
+    "depends_on": [
+      "payment.payment_processor.TxStatus",
+      "payment.payment_processor.Tx"
+    ],
+    "start_line": 60,
+    "end_line": 67,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "payment.payment_processor.Cash.rev": {
+    "id": "payment.payment_processor.Cash.rev",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/payment/payment_processor.py",
+    "relative_path": "payment/payment_processor.py",
+    "depends_on": [
+      "payment.payment_processor.TxStatus",
+      "payment.payment_processor.Tx"
+    ],
+    "start_line": 69,
+    "end_line": 77,
+    "has_docstring": false,
+    "docstring": ""
+  },
+  "payment.payment_processor.Cash.ret": {
+    "id": "payment.payment_processor.Cash.ret",
+    "component_type": "method",
+    "file_path": "/home/supriyo/Desktop/DocAgent/DocAgent-main/data/raw_test_repo/payment/payment_processor.py",
+    "relative_path": "payment/payment_processor.py",
+    "depends_on": [],
+    "start_line": 79,
+    "end_line": 85,
+    "has_docstring": false,
+    "docstring": ""
+  }
+}
